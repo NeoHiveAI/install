@@ -1,3 +1,40 @@
+## v1.9.0 (2026-12-02)
+
+## What's Changed
+* [HIVE-859] Install semantic-release in its own folder so the candidate build can resolve its version by @Rgonzales4 in https://github.com/NeoHiveAI/MemVec/pull/314
+* [HIVE-598] Install the Codex plugin through its marketplace and create Cursor's plugins folder in the dashboard steps by @Rgonzales4 in https://github.com/NeoHiveAI/MemVec/pull/304
+* [HIVE-600] Let the `explore-neohive` subagent use NeoHive tools whatever the MCP server is named by @Rgonzales4 in https://github.com/NeoHiveAI/MemVec/pull/311
+* [HIVE-895] Add ChatGPT desktop app install steps to the Install Instructions panel by @Rgonzales4 in https://github.com/NeoHiveAI/MemVec/pull/347
+* [HIVE-871] Mask the token fields in the setup wizard by @Rgonzales4 in https://github.com/NeoHiveAI/MemVec/pull/338
+* [HIVE-888] Publish the MCP Registry listing from `Release: Promote` by @Rgonzales4 in https://github.com/NeoHiveAI/MemVec/pull/348
+* [HIVE-880] Refuse an outdated public installer when reinstalling our internal production instance, and list the sync PRs to merge by @Rgonzales4 in https://github.com/NeoHiveAI/MemVec/pull/343
+* [HIVE-418] Draft the Headway announcement with Claude in the release run summary and Slack by @Rgonzales4 in https://github.com/NeoHiveAI/MemVec/pull/344
+* [HIVE-518] Announce a published release to the team in a configurable Slack channel by @Rgonzales4 in https://github.com/NeoHiveAI/MemVec/pull/345
+* [HIVE-602] Let `memory_store` save the caller's metadata on every row by @Rgonzales4 in https://github.com/NeoHiveAI/MemVec/pull/312
+* [HIVE-603] [HIVE-613] Stop per-prompt recalls from counting as real recalls, and drop the false auto-capture claim by @Rgonzales4 in https://github.com/NeoHiveAI/MemVec/pull/307
+* [HIVE-866] End a sync straight away when its Hive or Index is deleted by @Rgonzales4 in https://github.com/NeoHiveAI/MemVec/pull/335
+* [HIVE-596] Stop the migrate-memory skill asking for an Index that memory_store ignores by @Rgonzales4 in https://github.com/NeoHiveAI/MemVec/pull/310
+* [HIVE-894] Show a can't-reach-NeoHive screen instead of the licence screen when the licence check fails by @Rgonzales4 in https://github.com/NeoHiveAI/MemVec/pull/349
+* [HIVE-924] Add SharePoint connections that sign in with an Entra app client secret by @Rgonzales4 in https://github.com/NeoHiveAI/MemVec/pull/360
+* [HIVE-924] Add a provider-agnostic file sync engine for external document libraries by @Rgonzales4 in https://github.com/NeoHiveAI/MemVec/pull/361
+* [HIVE-924] Sync SharePoint document libraries into an Index on a schedule by @Rgonzales4 in https://github.com/NeoHiveAI/MemVec/pull/362
+* [HIVE-924] Add SharePoint connections and synced Document Indexes to the dashboard by @Rgonzales4 in https://github.com/NeoHiveAI/MemVec/pull/363
+* [HIVE-924] Add a SharePoint test fixture that serves a local folder for testing the dashboard by @Rgonzales4 in https://github.com/NeoHiveAI/MemVec/pull/365
+* [HIVE-911] Make memory_forget forget every row of a Memory and refuse ids from other Indexes by @Rgonzales4 in https://github.com/NeoHiveAI/MemVec/pull/350
+* [HIVE-930] MCPB Claude Desktop connector, one bundle per Hive by @azchu in https://github.com/NeoHiveAI/MemVec/pull/358
+* [HIVE-949] Explain why synced files are not indexed and keep the source Partial by @Rgonzales4 in https://github.com/NeoHiveAI/MemVec/pull/372
+* [HIVE-957] Retry a synced file on the next sync when NeoHive made it fail by @Rgonzales4 in https://github.com/NeoHiveAI/MemVec/pull/373
+* [HIVE-720] Dashboard redesign by @azchu in https://github.com/NeoHiveAI/MemVec/pull/309
+* rc-fix: [HIVE-964] Say where each recall and context result came from (release/v1.9) by @Nader-Awad in https://github.com/NeoHiveAI/MemVec/pull/376
+* rc-fix: [HIVE-756] Match the Share Index dialog to the Shared Index screen (release/v1.9) by @YEADOS in https://github.com/NeoHiveAI/MemVec/pull/381
+* rc-fix: [HIVE-966] Fit the install steps, sidebar and setup to mobile view (release/v1.9) by @azchu in https://github.com/NeoHiveAI/MemVec/pull/383
+* rc-fix: [HIVE-965] Reuse a saved Connection when adding a Hive (release/v1.9) by @YEADOS in https://github.com/NeoHiveAI/MemVec/pull/379
+* rc-fix: [HIVE-967] Offer SharePoint when adding a Hive and in setup (release/v1.9) by @YEADOS in https://github.com/NeoHiveAI/MemVec/pull/385
+
+
+**Full Changelog**: https://github.com/NeoHiveAI/MemVec/compare/v1.8.0...v1.9.0
+
+
 ## v1.8.0 (2026-10-29)
 
 ## What's Changed
